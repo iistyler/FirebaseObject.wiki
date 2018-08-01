@@ -80,3 +80,24 @@ Object path allows specific classes or objects to change the path that is used f
 
 #### Methods
 
+`loadSelfPath` - path used for `loadSelf` call, defaults to defaultTablePath.
+
+`saveTablePath` - path used for determining the table to save a new object in, defaults to defaultTablePath.
+
+`saveTableItemPath` - path used for saving an existing item, defaults to deleteTableItemPath.
+
+`deleteTableItemPath` - path used for deleting an item, defaults to deleteTableItemPath.
+
+`defaultTablePath` - The default path for the objects table, defaults to UserId/TableName
+
+`defaultItemPath` - The default path for the object, defaults to `defaultTablePath`/ObjectUID
+
+`loadChildrenPath` - The path used for loading children, defaults to UserId/ChildTableName
+
+`loadAssociatedPath` - The path used for loading associated objects, defaults to UserId/AssociatedTableName/UID
+
+`loadChildrenConditionParameter` - The parameter used for filtering children, defaults to TableName + `Id`
+
+`loadChildrenConditionValue` - The value used for filtering children, defaults to the parent UID.
+
+`loadAllPath` - The path used for loading all of a given type. Defaults to UserId/TableName
