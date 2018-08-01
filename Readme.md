@@ -16,11 +16,17 @@ FirebaseObject is a convenience class that inherits all behaviour of `Savable` `
 
 Allows a model to be saved to firebase
 
+##### Properties
+
+`data` - JSON data that is saved to firebase.
+
 ##### Methods
 
-To save the objects data you can call the `save` method on a subclass of this class and it will save the `data` property to firebase.
+`save` - saves the contents of the `data` property to firebase.
 
-Prior to saving `willSave` is called, and after saving `didSave` is called. These two methods can be overridden to perform an action at either point.
+`willSave` - Does nothing in the base class, is called prior to saving.
+
+`didSave` - Does nothing in the base class, is called after saving.
 
 #### Deletable
 
@@ -30,11 +36,13 @@ Allows a model to be deleted from firebase
 
 ##### Methods
 
-To delete the objects from firebase you can call the `delete` method on a subclass of this class and it will remove the record.
+`delete` - Removes the object record from firebase.
 
-Prior to saving `willDelete` is called, and after saving `didDelete` is called. These two methods can be overridden to perform an action at either point.
+`willDelete` - Does nothing in the base class, is called prior to deleting.
 
-Before saving `shouldDelete` is called to verify the delete should happen. In this base class this always returns true but you can override that to perform extra logic there.
+`didDelete` - Does nothing in the base class, is called after deleting.
+
+`shouldDelte` - Is called to verify the delete should happen. In this base class this always returns true but can override that to perform additional logic.
 
 #### Loadable
 
@@ -43,6 +51,8 @@ Before saving `shouldDelete` is called to verify the delete should happen. In th
 This class is for loading information from firebase. This includes loading the object itself, its children, or any other associated objects.
 
 ##### Properties
+
+`childTypes` - 
 
 
 ##### Methods
