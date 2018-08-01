@@ -42,7 +42,7 @@ Allows a model to be deleted from firebase
 
 `didDelete` - Does nothing in the base class, is called after deleting.
 
-`shouldDelte` - Is called to verify the delete should happen. In this base class this always returns true but can override that to perform additional logic.
+`shouldDelete` - Is called to verify the delete should happen. In this base class this always returns true but can override that to perform additional logic.
 
 #### Loadable
 
@@ -52,7 +52,14 @@ This class is for loading information from firebase. This includes loading the o
 
 ##### Properties
 
-`childTypes` - 
+`childTypes` - An array of classes that are children of the current class.
 
+`children` - JSON indexed by ID of all child objects loaded for the given object.
+
+`associatedObjectTypes` - An array of classes that are associated with the current class (Have a linked ID).
+
+`associatedObjects` - JSON indexed by ID of all associated objects loaded for the given object.
 
 ##### Methods
+
+`loadAllOfType`
