@@ -62,4 +62,4 @@ This class is for loading information from firebase. This includes loading the o
 
 ##### Methods
 
-`loadAllOfType`
+`loadAllOfType` - 
